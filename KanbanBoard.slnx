@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KanbanBoard.Api/KanbanBoard.Api.csproj" />
+    <Project Path="src/KanbanBoard.SharedKernel/KanbanBoard.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Boards/" />
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/KanbanBoard.Modules.Identity.Application/KanbanBoard.Modules.Identity.Application.csproj" />
+    <Project Path="src/Modules/KanbanBoard.Modules.Identity.Contracts/KanbanBoard.Modules.Identity.Contracts.csproj" />
+    <Project Path="src/Modules/KanbanBoard.Modules.Identity.Domain/KanbanBoard.Modules.Identity.Domain.csproj" />
+    <Project Path="src/Modules/KanbanBoard.Modules.Identity.Infrastructure/KanbanBoard.Modules.Identity.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Tasks/" />
+</Solution>

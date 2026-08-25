@@ -1,0 +1,38 @@
+## Visual Studio / .NET Core ##
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+logs/
+*.log
+
+## User-specific files ##
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.DotSettings.user
+
+## IDE / Editors ##
+.vs/
+.idea/
+.vscode/
+*.swp
+*.~*
+.DS_Store
+Thumbs.db
+
+## Build / Output ##
+publish/
+[Tt]est[Rr]esults/
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+
+## Environment Settings ##
+# Uncomment if you want to ignore local development settings containing secrets:
+# appsettings.Development.json
+# appsettings.Local.json
